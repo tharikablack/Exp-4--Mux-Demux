@@ -15,10 +15,12 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 142717" src="https://github.com/user-attachments/assets/9a397d61-c832-496c-a57c-8b9b391157b4" />
 
 
 ## **Testbench Program
 
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 142733" src="https://github.com/user-attachments/assets/87445527-0a03-45f2-a7be-91b625ddf964" />
 
 
 ## Truth Table
@@ -85,6 +87,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1637" height="871" alt="Screenshot 2026-11-30 150424" src="https://github.com/user-attachments/assets/cfc8218f-4dae-47f7-a842-ad1854e5366f" />
 
 ## Viva-Voce Questions
 
